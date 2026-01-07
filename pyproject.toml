@@ -1,0 +1,39 @@
+[project]
+name = "image-propagation"
+version = "0.1.0"
+description = "Prototype pipeline for sneaker authenticity scoring via multi-modal retrieval embeddings"
+requires-python = ">=3.10"
+authors = [
+  { name = "Alexey Guchko" }
+]
+dependencies = [
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "transformers>=4.37",
+  "sentence-transformers>=2.2",
+  "faiss-cpu>=1.7.4",
+  "numpy>=1.24",
+  "scikit-learn>=1.3",
+  "opencv-python>=4.8",
+  "Pillow>=10.0",
+  "scikit-image>=0.21",
+  "streamlit>=1.29",
+  "pydantic>=2.5",
+  "python-dotenv>=1.0",
+  "segment-anything>=1.0",
+  "openai>=1.12",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "black>=23.10",
+  "ruff>=0.1.7"
+]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
